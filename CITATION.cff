@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this report or its code, please cite it as below."
+authors:
+  - family-names: "Nainby"
+    given-names: "Jack"
+title: "Evaluating Deep Learning Architectures and Training Strategies for Facial Emotion Recognition Using the FER2013 Dataset"
+version: 1.0.0
+date-released: 2026-12-01
+url: "https://github.com/Jack-Nainby/cnn-vs-transfer-learning-emotion-recognition"
+repository-code: "https://github.com/Jack-Nainby/cnn-vs-transfer-learning-emotion-recognition"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - facial expression recognition
+  - deep learning
+  - convolutional neural networks
+  - transfer learning
+  - FER2013
