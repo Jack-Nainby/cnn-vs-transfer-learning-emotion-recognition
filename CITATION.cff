@@ -8,9 +8,6 @@ version: 1.0.0
 date-released: 2026-12-01
 url: "https://github.com/Jack-Nainby/cnn-vs-transfer-learning-emotion-recognition"
 repository-code: "https://github.com/Jack-Nainby/cnn-vs-transfer-learning-emotion-recognition"
-license:
-  - MIT
-  - CC-BY-4.0
 keywords:
   - facial expression recognition
   - deep learning
