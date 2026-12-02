@@ -281,7 +281,7 @@ The original written and visual materials created for this project, including th
 technical report and original figures, are licensed under
 [Creative Commons Attribution 4.0 International (CC BY 4.0)](
 https://creativecommons.org/licenses/by/4.0/). See
-[LICENSE-CC-BY-4.0.txt](LICENSE-CC-BY-4.0.txt).
+[LICENSE-CC-BY-4.0](LICENSE-CC-BY-4.0).
 
 These licences apply only to material created by the project author. They do not
 apply to the FER2013 dataset, third-party materials, or pretrained model weights.
