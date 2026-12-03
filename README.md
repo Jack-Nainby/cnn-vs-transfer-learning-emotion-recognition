@@ -300,33 +300,9 @@ These are two different directory layouts for the same project. The paths should
 
 ## Preparing the Docker/Jupyter working directories
 
-The repository includes `scripts/check_environment.py`, which can be used to prepare the working directories required by the notebooks.
+Before running the notebooks, use `scripts/check_environment.py` to initialise the Docker/Jupyter working directories and check TensorFlow GPU and CPU execution.
 
-The script checks for the existence of the following directories and creates them if they do not already exist:
-
-```text
-confusion_matrices/
-data/
-histories/
-models/
-plots/
-plots/confusion_matrices/
-plots/history/
-reports/
-results/
-src/
-```
-
-The environment checker is stored in `scripts/` in the GitHub repository. To prepare the separate Docker/Jupyter working directory, make the script available inside the Docker environment and run it with `/workspace` as the current working directory.
-
-For example, when the script is available at the root of the Docker workspace:
-
-```bash
-cd /workspace
-python check_environment.py
-```
-
-Running the script from the GitHub repository root instead will prepare directories in that repository checkout, not in a separate Docker working directory.
+The full setup procedure, including the required file locations, is described in the [Reproducibility](#reproducibility) section.
 
 ### GPU and CPU checks
 
@@ -459,13 +435,11 @@ data/testing_data.csv
 
 These processed CSV files are generated locally and do not need to be downloaded separately.
 
-1. `CNN_all.ipynb` — custom CNN experiments.
-2. `Transfer_part1.ipynb` — first-stage transfer-learning experiments.
-3. `Transfer_part2.ipynb` — second-stage transfer-learning experiments.
-4. `All_Plots.ipynb` — plot generation and visualisation of the experimental results.
+Run the notebooks in the following order:
 
-Once all of the directories and files are correct, run the experiment's notebooks. Bear in mind that `All_Plots.ipynb` must be run last, and that `Transfer_part1.ipynb` ends by automatically starting `Transfer_part2.ipynb` - so, `Transfer_part2.ipynb` does not need to be run seperately.
-Also note that `Transfer_part2.ipynb` cannot be run without the output from `Transfer_part1.ipynb`, and `All_Plots.ipynb` cannot be run without the output of all three prior notebooks.
+1. `CNN_all.ipynb` — custom CNN experiments.
+2. `Transfer_part1.ipynb` — first-stage transfer-learning experiments. This notebook automatically starts `Transfer_part2.ipynb`, so the second notebook does not need to be launched separately.
+3. `All_Plots.ipynb` — plot generation and visualisation of the experimental results. This notebook must be run last, after the preceding experiments have completed.
 
 Training is resource-intensive and may take substantially longer on different hardware. Results may also vary with software versions, hardware, random seeds and other execution details. The reported results are the outcomes of the recorded experimental runs, not guaranteed results from every rerun.
 
