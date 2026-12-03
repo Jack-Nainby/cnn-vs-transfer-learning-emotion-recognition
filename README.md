@@ -192,6 +192,10 @@ The repository's visible structure is:
 ```text
 cnn-vs-transfer-learning-emotion-recognition/
 │
+├── .github/
+│   └── ISSUE_TEMPLATE/
+│       └── bug_report.md
+│
 ├── data/
 │   └── processed/
 │
@@ -212,6 +216,7 @@ cnn-vs-transfer-learning-emotion-recognition/
 │
 ├── .gitignore
 ├── CITATION.cff
+├── CONTRIBUTING.md
 ├── Dockerfile
 ├── LICENSE
 ├── LICENSE-CC-BY-4.0
@@ -223,6 +228,7 @@ The main repository components are:
 
 | Path | Contents |
 |---|---|
+| `.github/ISSUE_TEMPLATE/` | GitHub issue templates for bug reports and reproducibility problems. |
 | `data/processed/` | Repository-side location for processed data-related files. Dataset CSV files are excluded from version control. |
 | `notebooks/` | The four Jupyter notebooks used for the experiments and plot generation. |
 | `reports/` | Project reports and related written material. |
@@ -231,6 +237,7 @@ The main repository components are:
 | `src/` | Python source code and supporting modules. |
 | `.gitignore` | Files and directories excluded from version control. |
 | `CITATION.cff` | Citation metadata for the project. |
+| `CONTRIBUTING.md` | Guidance for reporting issues and contributing to the project. |
 | `Dockerfile` | Docker environment definition. |
 | `LICENSE` | MIT licence for original code and software. |
 | `LICENSE-CC-BY-4.0` | Creative Commons Attribution 4.0 licence for original written and visual material. |
@@ -459,6 +466,12 @@ Potential extensions include:
 Citation metadata is provided in `CITATION.cff`.
 
 If you use this project, its code or its report, please cite the repository using the information in that file.
+
+## Contributing
+
+Contributions that improve the documentation, clarify the methodology or resolve reproducibility problems are welcome.
+
+Please read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting an issue or pull request.
 
 ## Author
 
