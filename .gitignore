@@ -5,6 +5,9 @@
 /data/processed/validation_data.csv
 /data/processed/testing_data.csv
 
+# Raw FER2013 dataset if placed directly in the repository data directory
+/data/fer2013.csv
+
 # Trained neural network models
 *.keras
 *.h5
