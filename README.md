@@ -46,9 +46,13 @@ The `fer2013.csv` file used in this project was obtained from the following Kagg
 
 [FER 2013 – Kaggle dataset](https://www.kaggle.com/datasets/muhammadahmed3092/fer-2013)
 
-The original dataset is associated with the Kaggle *Challenges in Representation Learning: Facial Expression Recognition Challenge*.
+The original dataset is associated with the Kaggle *Challenges in Representation Learning: Facial Expression Recognition Challenge* associated with the ICML 2013 Workshop on Challenges in Representation Learning.
 
 The accompanying research paper is:
+
+Goodfellow, I. J., et al. (2015). *Challenges in representation learning: A report on three machine learning contests.* Neural Networks, 64, 59–63. [https://doi.org/10.1016/j.neunet.2014.09.005](https://doi.org/10.1016/j.neunet.2014.09.005).
+
+or the preprint:
 
 Goodfellow, I. J., Erhan, D., Carrier, P. L., et al. (2013). *Challenges in Representation Learning: A Report on Three Machine Learning Contests.* arXiv:1307.0414.
 
